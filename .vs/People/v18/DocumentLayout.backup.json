@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\patip\\source\\repos\\People\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,14 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|solutionrelative:people\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7F5E00F2-BC9A-4012-AE4C-8554EB4DF567}|People\\People.csproj|c:\\users\\patip\\source\\repos\\people\\people\\data\\peopledbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,11 +42,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\patip\\source\\repos\\People\\People\\App.xaml.cs",
               "RelativeDocumentMoniker": "People\\App.xaml.cs",
@@ -60,20 +60,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\patip\\source\\repos\\People\\People\\MainPage.xaml",
               "RelativeDocumentMoniker": "People\\MainPage.xaml",
               "ToolTip": "C:\\Users\\patip\\source\\repos\\People\\People\\MainPage.xaml",
               "RelativeToolTip": "People\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAF8AAABfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-30T17:30:19.191Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\patip\\source\\repos\\People\\People\\App.xaml",
               "RelativeDocumentMoniker": "People\\App.xaml",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\patip\\source\\repos\\People\\People\\MauiProgram.cs",
               "RelativeDocumentMoniker": "People\\MauiProgram.cs",
@@ -94,18 +94,17 @@
               "RelativeToolTip": "People\\MauiProgram.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAADwvxMAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:20:47.219Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T17:20:47.219Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\patip\\source\\repos\\People\\People\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "People\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\patip\\source\\repos\\People\\People\\MainPage.xaml.cs",
               "RelativeToolTip": "People\\MainPage.xaml.cs",
-              "ViewState": "AgIAAHoAAAAAAAAAAAAkwJMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwJMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T17:18:49.775Z",
               "EditorCaption": ""
@@ -120,8 +119,7 @@
               "RelativeToolTip": "People\\PersonRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:16:19.242Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T17:16:19.242Z"
             },
             {
               "$type": "Document",
@@ -133,8 +131,7 @@
               "RelativeToolTip": "People\\Data\\PeopleDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:15:34.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T17:15:34.384Z"
             },
             {
               "$type": "Document",
@@ -146,8 +143,7 @@
               "RelativeToolTip": "People\\Models\\Person.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:14:35.932Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T17:14:35.932Z"
             }
           ]
         }
