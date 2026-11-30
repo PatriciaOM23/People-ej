@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc643ede6412351e4a43" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="People.MainActivity, People">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc643ede6412351e4a43" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="People.MainApplication, People" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="People" module-name="People.dll">
+    <type assembly-qualified-name="People.MainActivity, People, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="people.MainActivity" java-key="crc643ede6412351e4a43.MainActivity" managed-key="People.MainActivity" partial-assembly-qualified-name="People.MainActivity, People" />
+    <type assembly-qualified-name="People.MainApplication, People, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="people.MainApplication" java-key="crc643ede6412351e4a43.MainApplication" managed-key="People.MainApplication" partial-assembly-qualified-name="People.MainApplication, People" />
+  </acw-types>
+</api>
