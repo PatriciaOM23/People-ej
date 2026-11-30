@@ -105,3 +105,49 @@
     </ScrollView>
 
 </ContentPage>
+
+// 1. Cómo se definen filas y columnas
+Auto: la fila o columna mide exactamente lo que necesita su contenido (por ejemplo, la altura de un Entry o de un botón).
+
+*: reparte el espacio disponible de forma proporcional. Si pones *,*,*,* en columnas, cada una ocupa 1/4 (25%) del ancho disponible. Si pones *,*, cada una ocupa 50%.
+
+RowSpacing y ColumnSpacing: separación automática entre filas y entre columnas sin tener que poner márgenes uno por uno.
+
+2. El Grid principal (toda la pantalla)
+Tiene RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,*" (9 filas, de la 0 a la 8):
+
+Fila 0 (Auto): nameEntry (Nombre), ocupa todo el ancho.
+
+Fila 1 (Auto): un Grid anidado con ColumnDefinitions="*,*" → ageEntry a la izquierda (Grid.Column="0") y birthDateEntry a la derecha (Grid.Column="1"), mitad y mitad.
+
+Fila 2 (Auto): otro Grid anidado *,* con dos HorizontalStackLayout para poner cada control (CheckBox y Switch) pegado a su Label.
+
+Fila 3 (Auto): courseEntry (Curso) a ancho completo.
+
+Fila 4 (Auto): un VerticalStackLayout con gradeLabel encima y gradeSlider debajo.
+
+Fila 5 (Auto): un Grid con ColumnDefinitions="*,*,*,*" para los 4 botones en línea (Añadir, Actualizar, Eliminar, Limpiar), cada uno en su Grid.Column (0, 1, 2, 3) ocupando el mismo ancho.
+
+Fila 6 (Auto): statusMessage para mostrar los mensajes de estado/error.
+
+Fila 7 (Auto): el botón "Obtener todas las personas".
+
+Fila 8 (*): peopleList (CollectionView), pensada para llevarse el espacio sobrante.
+
+3. El Grid dentro de cada fila del CollectionView
+Dentro del DataTemplate de peopleList, cada persona se dibuja con otro Grid:
+
+XML
+<Grid ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="8" Padding="4">
+    Grid.Column="0" (Auto): Id (ancho ajustado al número).
+
+Grid.Column="1" (*): Name (se estira para ocupar el espacio libre restante).
+
+Grid.Column="2" (Auto): Curso (ancho ajustado al texto del curso).
+
+Grid.Column="3" (Auto): Nota formateada como Nota: X.X.
+
+4. Detalle importante del layout actual ("y tal")
+El ScrollView envolviendo al Grid principal: cuando un Grid está dentro de un ScrollView, el alto total lo marca el contenido. En ese caso, la última fila * del Grid principal no tiene un alto fijo heredado de la pantalla, por lo que conviene dar un HeightRequest al CollectionView (por ejemplo HeightRequest="220") para que la lista siempre tenga un alto claro y no se aplaste ni dé problemas al hacer scroll.
+
+VerticalOptions / HorizontalOptions: si notas que un CheckBox se ve enorme o el Slider demasiado largo, ajustar WidthRequest/HeightRequest y HorizontalOptions="Start" ayuda a que no se estiren más de la cuenta.
